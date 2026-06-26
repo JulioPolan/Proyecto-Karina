@@ -1,6 +1,6 @@
-# MediConnect - Sistema de Gestión Clínica Integral
+# FarmaAlert - Sistema de Gestión Clínica Integral
 
-MediConnect es una plataforma web centralizada diseñada para la red de clínicas de **Innovatech Solutions**. Este sistema permite la administración eficiente de pacientes, médicos, citas y expedientes clínicos digitales mediante una arquitectura desacoplada basada en un monorepo.
+FarmaAlert es una plataforma web centralizada diseñada para la red de clínicas de **Innovatech Solutions**. Este sistema permite la administración eficiente de pacientes, médicos, citas y expedientes clínicos digitales mediante una arquitectura desacoplada basada en un monorepo.
 
 ---
 
